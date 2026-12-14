@@ -52,7 +52,7 @@ Com sua própria conta, inspecione formato, atributos e validade. Teste revogaç
 
 ## Referências técnicas
 
-- [OWASP WSTG — Vulnerable Remember Password](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/04-Authentication_Testing/05-Testing_for_Vulnerable_Remember_Password/)
+- [OWASP WSTG — Authentication Testing](https://owasp.org/www-project-web-security-testing-guide/)
 - [OWASP Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
 - [CWE-539 — Persistent Cookies Containing Sensitive Information](https://cwe.mitre.org/data/definitions/539.html)
 - [CWE-613 — Insufficient Session Expiration](https://cwe.mitre.org/data/definitions/613.html)

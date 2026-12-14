@@ -29,13 +29,12 @@ Autenticação e autorização são controles diferentes. Um cliente pode estar 
 2. [JSON Web Token (JWT)](jwt/README.md)
    Entenda a estrutura `header.payload.signature`, o que a assinatura protege e as diferenças entre HS256 e RS256.
 
-3. [Atividade prática com JWT](jwt/practical/README.md)
-   Observe no código como Base64URL, o conteúdo assinado e as chaves participam da criação e da validação do token.
-
-4. [Vulnerabilidades de autenticação](vulnerabilities/README.md)
+3. [Vulnerabilidades de autenticação](vulnerabilities/README.md)
    Estude 15 falhas comuns, com exemplos, formas seguras de identificação e medidas de proteção.
 
 Quando um termo em inglês ou uma sigla atrapalhar meu raciocínio, posso consultar o [glossário](glossary.md).
+
+Os exemplos Python que antes acompanhavam este módulo foram preservados em [material prático arquivado](../../archive/practical-jwt/README.md), fora da trilha teórica.
 
 ## Como vou revisar este módulo
 

@@ -64,6 +64,6 @@ Inspecione cookies da sua própria sessão. Verifique atributos, escopo, duraç�
 ## Referências técnicas
 
 - [OWASP Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
-- [OWASP WSTG — Cookie Attributes](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/06-Session_Management/02-Cookies_Attributes/)
+- [OWASP WSTG — Session Management](https://owasp.org/www-project-web-security-testing-guide/)
 - [CWE-614 — Cookie Without Secure](https://cwe.mitre.org/data/definitions/614.html)
 - [CWE-1004 — Cookie Without HttpOnly](https://cwe.mitre.org/data/definitions/1004.html)

@@ -51,6 +51,6 @@ Rate limiting reduz o volume de tentativas, mas não corrige uma senha que já �
 
 ## Referências técnicas
 
-- [OWASP WSTG — Default Credentials](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/04-Authentication_Testing/02-Testing_for_Default_Credentials/)
+- [OWASP WSTG — Authentication Testing](https://owasp.org/www-project-web-security-testing-guide/)
 - [CWE-1392 — Use of Default Credentials](https://cwe.mitre.org/data/definitions/1392.html)
 - [CWE-798 — Use of Hard-coded Credentials](https://cwe.mitre.org/data/definitions/798.html)

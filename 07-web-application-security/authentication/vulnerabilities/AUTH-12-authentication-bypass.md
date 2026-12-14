@@ -50,6 +50,6 @@ Inventarie endpoints e estados de autenticação. Compare web, API, mobile e ver
 
 ## Referências técnicas
 
-- [OWASP WSTG — Bypassing Authentication Schema](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/04-Authentication/04-Bypassing_Authentication_Schema/)
-- [OWASP WSTG — Weaker Authentication in Alternative Channel](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/04-Authentication/10-Weaker_Authentication_in_Alternative_Channel/)
+- [OWASP WSTG — Authentication Testing](https://owasp.org/www-project-web-security-testing-guide/)
+- [OWASP WSTG — Authentication Testing](https://owasp.org/www-project-web-security-testing-guide/)
 - [CWE-287 — Improper Authentication](https://cwe.mitre.org/data/definitions/287.html)

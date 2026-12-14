@@ -49,6 +49,6 @@ A igualdade dos valores é um sinal, mas confirme se a cópia anterior realmente
 
 ## Referências técnicas
 
-- [OWASP WSTG — Session Fixation](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/06-Session_Management/03-Session_Fixation/)
+- [OWASP WSTG — Session Management](https://owasp.org/www-project-web-security-testing-guide/)
 - [OWASP Session Management Cheat Sheet — Renew the Session ID](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#renew-the-session-id-after-any-privilege-level-change)
 - [CWE-384 — Session Fixation](https://cwe.mitre.org/data/definitions/384.html)

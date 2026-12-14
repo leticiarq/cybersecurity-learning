@@ -56,5 +56,5 @@ Expiração encerra uma credencial quando o tempo acaba. Revogação a encerra a
 ## Referências técnicas
 
 - [OWASP Session Management Cheat Sheet — Session Expiration](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#session-expiration)
-- [OWASP WSTG — Logout Functionality](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/06-Session_Management/06-Logout_Functionality/)
+- [OWASP WSTG — Session Management](https://owasp.org/www-project-web-security-testing-guide/)
 - [CWE-613 — Insufficient Session Expiration](https://cwe.mitre.org/data/definitions/613.html)

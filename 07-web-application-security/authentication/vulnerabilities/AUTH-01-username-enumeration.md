@@ -59,6 +59,6 @@ O comportamento desejado é externamente equivalente. Se a diferença ocorrer ap
 
 ## Referências técnicas
 
-- [OWASP WSTG — Account Enumeration](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/03-Identity_Management/04-Account_Enumeration_and_Guessable_User_Account/)
+- [OWASP WSTG — Identity Management Testing](https://owasp.org/www-project-web-security-testing-guide/)
 - [OWASP Authentication Cheat Sheet — Authentication Responses](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html#authentication-responses)
 - [CWE-204 — Observable Response Discrepancy](https://cwe.mitre.org/data/definitions/204.html)

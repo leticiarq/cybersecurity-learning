@@ -14,7 +14,7 @@ A assinatura permite detectar alterações e verificar quem tinha a chave capaz 
 2. [HS256](hs256.md) — o mesmo segredo assina e verifica.
 3. [RS256](rs256.md) — a chave privada assina e a chave pública verifica.
 4. [HS256 ou RS256?](hs256-vs-rs256.md) — escolha baseada na fronteira de confiança.
-5. [Atividade prática](practical/README.md) — observe HMAC e um JWT RS256 funcionando no código.
+5. Revise os conceitos sem executar código. Os exemplos históricos foram preservados em [material prático arquivado](../../../archive/practical-jwt/README.md), fora do escopo deste repositório.
 
 Antes de avançar, preciso guardar esta ideia: **JWT é um formato, não uma solução completa de autenticação**. Expiração, revogação, transporte, armazenamento e autorização continuam sendo responsabilidades da aplicação.
 

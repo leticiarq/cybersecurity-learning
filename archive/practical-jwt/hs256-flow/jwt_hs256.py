@@ -2,6 +2,7 @@ import hashlib
 import hmac
 
 message = "Hello, world!"
+# Exemplo deliberadamente fraco; nunca use uma senha humana como chave real.
 key = "SUPER"
 
 message_bytes= message.encode("utf-8")

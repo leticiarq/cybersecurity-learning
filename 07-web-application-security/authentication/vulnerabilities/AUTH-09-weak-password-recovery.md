@@ -58,5 +58,5 @@ Com contas de teste, desenhe todas as etapas e transições. Verifique:
 ## Referências técnicas
 
 - [OWASP Forgot Password Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html)
-- [OWASP WSTG — Weak Password Change or Reset](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/04-Authentication/09-Weak_Password_Change_or_Reset_Functionalities/)
+- [OWASP WSTG — Authentication Testing](https://owasp.org/www-project-web-security-testing-guide/)
 - [CWE-640 — Weak Password Recovery Mechanism](https://cwe.mitre.org/data/definitions/640.html)
